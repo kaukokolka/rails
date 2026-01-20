@@ -39,12 +39,6 @@ bool calcSpeed = false;            // Tracks if speed calculation is active
 bool wasOnTheOthaOne = false;      // Tracks if bogie passed the 2nd sensor(warns 1st sensor not to calcSpeed)
 
 
-//dc motor (rail)
-const int motorUpdateInterval = 50; // Time interval for checking if motor should start running (ms)
-unsigned long lastMotorUpdate = 0; // Tracks last motor update time
-bool motorActive = true;          // Tracks if the motor cycle is active
-bool increasing = true;            // Whether motor speed is increasing or decreasing
-
 void setup(){
   Serial.begin(9600);
   //Set pins as outputs
